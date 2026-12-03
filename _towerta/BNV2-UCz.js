@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{At as e,It as t,Kt as n,Nt as r,et as i,vt as a}from"#entry";var o=t({__name:`index`,setup(t){let{t:o}=i();return a({title:o(`pages.contribute.title`)}),(t,i)=>(n(),r(`div`,null,[...i[0]||=[e(`span`,null,`Contribute`,-1),e(`div`,{style:{height:`100vh`,width:`50px`,"background-color":`purple`}},null,-1)]]))}});export{o as default};

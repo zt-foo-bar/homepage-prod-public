@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{At as e,Ft as t,Kt as n,Nt as r,n as i,r as a}from"#entry";var o={};function s(a,o){return n(),r(`div`,null,[o[0]||=e(`div`,null,` User `,-1),t(i)])}var c=a(o,[[`render`,s]]);export{c as default};

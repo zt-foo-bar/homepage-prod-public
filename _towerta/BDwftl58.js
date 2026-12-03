@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{It as e,Kt as t,Nt as n,Yt as r,gn as i,r as a,vn as o}from"#entry";var s=e({__name:`BackgroundImage`,props:{src:{type:String,required:!0}},setup(e){return(a,o)=>(t(),n(`div`,{style:i({backgroundImage:`url('${e.src}')`})},[r(a.$slots,`default`,{},void 0,!0)],4))}}),c=o({default:()=>l}),l=a(s,[[`__scopeId`,`data-v-0b082def`]]);export{c as n,l as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{It as e,Kt as t,Nt as n,Yt as r,gn as i,ln as a,r as o}from"#entry";var s=o(e({__name:`DynamicBackground`,setup(e){let o=a(``);return a(null),(e,a)=>(t(),n(`div`,{style:i({backgroundImage:`url('${o.value}')`})},[r(e.$slots,`default`,{},void 0,!0)],4))}}),[[`__scopeId`,`data-v-b56b7540`]]);export{s as default};

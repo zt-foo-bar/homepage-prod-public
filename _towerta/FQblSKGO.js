@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Kt as e,Nt as t,Yt as n,r,vn as i}from"#entry";var a=i({default:()=>l}),o={},s={class:`fullscreen`};function c(r,i){return e(),t(`div`,s,[n(r.$slots,`default`,{},void 0,!0)])}var l=r(o,[[`render`,c],[`__scopeId`,`data-v-46789882`]]);export{a as n,l as t};
